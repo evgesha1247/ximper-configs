@@ -1,0 +1,43 @@
+# ~/.config/nano/nanorc — Tokyo Night
+# Палитра 256 цветов, ближайшие к токйонайту:
+#   #79f=#7aa2f7 (акцент)  #b9f=#bb9af7 (фиолет)  #f78=#f7768e (красный)
+#   #ccf=#c0caf5 (текст)   #558=#565f89 (приглуш)  #112=#1a1b26 (фон)
+#   #123=#24283b (карточки)
+
+## Поведение
+## set linenumbers          # номера строк слева (M-N — вкл/выкл)
+## set indicator            # полоса прокрутки справа
+## set mouse                # клики мышью: курсор и переключение меню
+set softwrap             # мягкий перенос длинных строк
+set autoindent
+set smarthome            # Home прыгает на первый непробельный символ
+set zap                  # Backspace/Delete стирают выделенное
+set tabsize 4
+set tabstospaces
+set trimblanks
+set atblanks             # мягкий перенос — по пробелам, не рвёт слова
+set backup
+set backupdir "~/.cache/nano/"
+set historylog           # история поиска/замены между сессиями
+set positionlog          # запоминает позицию курсора для последних файлов
+set locking              # не даёт открыть файл в двух nano одновременно
+## set constantshow         # строка:столбец постоянно на статус-баре
+
+## Интерфейс Tokyo Night
+set titlecolor bold,#ccf,#112
+set promptcolor bold,#ccf,#123
+set statuscolor bold,#112,#79f
+set errorcolor bold,#112,#f78
+set selectedcolor bold,#112,#b9f
+set numbercolor #558
+set keycolor #79f
+set functioncolor #558
+set minicolor #558,#112
+set scrollercolor #558,#112
+
+## Синтаксис: системные уже подключены в /etc/nanorc,
+## сюда — только наш оверлей (порядок: чем позже, тем выше приоритет)
+include "~/.config/nano/tokyonight.nanorc"
+## Интерфейс: без подсказок снизу, мини-бар сверху
+set nohelp
+set minibar

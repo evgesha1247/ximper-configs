@@ -24,5 +24,5 @@ hl.config({
         },
     },
 })
-hl.bind("$mainMod + ALT + G", hl.dsp.group.toggle())
-hl.bind("$mainMod + CTRL + G", hl.dsp.group.lock_active({ action = "toggle" }))
+hl.bind("SUPER + ALT + G", hl.dsp.group.toggle())
+hl.bind("SUPER + CTRL + G", hl.dsp.group.lock_active({ action = "toggle" }))

@@ -1,0 +1,8 @@
+# Оверлей поверх системных синтаксисов.
+
+## Hyprland-конфиги
+syntax "hypr" "\.conf$"
+color bold,#79f "^(bind|exec|monitor|layerrule|windowrule|source|general|input|decoration|animation|misc|env)"
+color #b9f "[$][A-Za-z0-9_]+"
+color italic,#558 "[[][A-Za-z0-9_]+[]]"
+color #558 "#.*$"

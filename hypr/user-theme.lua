@@ -5,7 +5,7 @@ hl.config({
         gaps_out = 6,
         border_size = 1,
         col = {
-            active_border = "rgba(7aa2f799) rgba(bb9af799) 45deg",
+            active_border = { colors = { "rgba(7aa2f799)", "rgba(bb9af799)" }, angle = 45 },
             inactive_border = "rgb(292e42)",
         },
     },
@@ -51,8 +51,8 @@ end)
 
 hl.unbind("SUPER + Print")
 
-hl.bind("$mainMod + SHIFT + S", hl.dsp.exec_cmd("/home/evg/.config/hypr/scripts/screenshot.sh region"))
-hl.bind("$mainMod + N", hl.dsp.exec_cmd("swaync-client -t -sw"))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("/home/evg/.config/hypr/scripts/screenshot.sh region"))
+hl.bind("SUPER + N", hl.dsp.exec_cmd("swaync-client -t -sw"))
 
 hl.layer_rule({ match = { namespace = "waybar" }, blur = true, ignore_alpha = 0.5 })
 hl.layer_rule({ match = { namespace = "swaync-notification-window" }, blur = true, ignore_alpha = 0.0 })

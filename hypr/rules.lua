@@ -11,7 +11,7 @@ hl.window_rule({
         title = "(Просмотр медиа)",
     },
     tag = "+images",
-    fullscreen = "on",
+    fullscreen = true,
 })
 hl.window_rule({
     name = "system_rule_3",
@@ -47,7 +47,7 @@ hl.window_rule({
         tag = "images",
     },
     tag = "+media",
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_8",
@@ -68,8 +68,8 @@ hl.window_rule({
     match = {
         class = "clipse",
     },
-    float = "on",
-    center = "on",
+    float = true,
+    center = true,
     size = "640 570",
 })
 hl.window_rule({
@@ -77,62 +77,62 @@ hl.window_rule({
     match = {
         class = "org.gnome.FileRoller",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_12",
     match = {
         class = "blueman-manager",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_13",
     match = {
         class = "io.github.kaii_lb.Overskride",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_14",
     match = {
         class = "overskride",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_15",
     match = {
         class = "nm-connection-editor",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_16",
     match = {
         class = "com.saivert.pwvucontrol",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_17",
     match = {
         class = "xdg-desktop-portal-gtk",
     },
-    float = "on",
+    float = true,
 })
 hl.window_rule({
     name = "system_rule_18",
     match = {
         title = "(Media viewer)",
     },
-    fullscreen = "on",
+    fullscreen = true,
 })
 hl.window_rule({
     name = "system_floating_border",
     match = {
-        float = "on",
+        float = true,
     },
-    border_size = "3",
+    border_size = 3,
 })
 hl.layer_rule({ match = { namespace = "logout_dialog" }, blur = true })
